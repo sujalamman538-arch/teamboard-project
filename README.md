@@ -49,12 +49,4 @@ python manage.py runserver 8001
 - **Usage Logs**: Every query is saved for admin review.
 - **Admin Dashboard**: Real-time stats available for admin users.
 
----
 
-## License
-
-MIT. See [LICENSE](LICENSE).
-
-## Author
-
-**Ankit Surana** · Data & AI Engineer · [ankitsurana.dev](https://ankitsurana.dev) · [LinkedIn](https://www.linkedin.com/in/ankitsurana002/) · [GitHub](https://github.com/AnkitSurana)
